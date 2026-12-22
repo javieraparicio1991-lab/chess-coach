@@ -1,0 +1,5 @@
+node_modules/
+.env
+
+# Estado de la partida y mensajes del agente
+.chess-bridge/

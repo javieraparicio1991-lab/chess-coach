@@ -1,0 +1,13 @@
+{
+  "name": "chess-coach",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Chess learning studio where an AI agent watches the board and coaches you live",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/chess.test.mjs",
+    "test:e2e": "node test/e2e.test.mjs"
+  }
+}
